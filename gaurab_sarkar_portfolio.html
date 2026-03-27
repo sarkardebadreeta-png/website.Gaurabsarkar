@@ -1,0 +1,1725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurab Sarkar | Vice President (R&D) - Textile Technologist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary-blue: #1e3a5f;
+            --dark-blue: #0f2744;
+            --accent-blue: #2c5282;
+            --light-blue: #e8f4f8;
+            --white: #ffffff;
+            --light-gray: #f7fafc;
+            --medium-gray: #718096;
+            --dark-gray: #2d3748;
+            --gold: #d4af37;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        nav.scrolled {
+            padding: 0.5rem 0;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-blue);
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-links a:hover { color: var(--primary-blue); }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-content {
+            color: var(--white);
+            animation: fadeInUp 1s ease;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+        .hero-title {
+            font-size: 1.3rem;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+        }
+        .hero-tagline {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            margin-bottom: 2rem;
+            max-width: 500px;
+            line-height: 1.7;
+        }
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        .stat-item { text-align: center; }
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            display: block;
+        }
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 0.3rem;
+        }
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            animation: fadeIn 1.2s ease 0.3s both;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .profile-container {
+            position: relative;
+            width: 400px;
+            height: 400px;
+        }
+        .profile-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: morph 8s ease-in-out infinite;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.1);
+        }
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+        }
+        .profile-img {
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border: 5px solid rgba(255,255,255,0.2);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+        .floating-icons {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+        .float-icon {
+            position: absolute;
+            background: rgba(255,255,255,0.1);
+            padding: 1rem;
+            border-radius: 50%;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--white);
+            font-size: 1.2rem;
+            animation: floatIcon 3s ease-in-out infinite;
+        }
+        .float-icon:nth-child(1) { top: 10%; left: 0; animation-delay: 0s; }
+        .float-icon:nth-child(2) { top: 60%; right: 0; animation-delay: 1s; }
+        .float-icon:nth-child(3) { bottom: 10%; left: 10%; animation-delay: 2s; }
+        @keyframes floatIcon {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        section { padding: 6rem 0; }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .section-tag {
+            display: inline-block;
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        .section-tag::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0.5rem auto 0;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark-blue);
+            margin-bottom: 1rem;
+        }
+        .section-subtitle {
+            color: var(--medium-gray);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about { background: var(--light-gray); }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image { position: relative; }
+        .about-img-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+        .about-img-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .about-img-wrapper:hover img { transform: scale(1.05); }
+        .experience-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: 1.5rem 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(30, 58, 95, 0.3);
+        }
+        .experience-badge .years {
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: block;
+            line-height: 1;
+        }
+        .experience-badge .text {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        .about-content h3 {
+            font-size: 2rem;
+            color: var(--dark-blue);
+            margin-bottom: 1.5rem;
+        }
+        .about-content p {
+            color: var(--medium-gray);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .expertise-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .expertise-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        .expertise-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        .expertise-item i {
+            color: var(--primary-blue);
+            font-size: 1.2rem;
+        }
+        .expertise-item span {
+            font-weight: 500;
+            color: var(--dark-gray);
+        }
+
+        .highlights { background: var(--white); }
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .highlight-card {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        .highlight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--accent-blue));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        .highlight-card:hover::before { transform: scaleX(1); }
+        .highlight-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-blue);
+            box-shadow: 0 20px 40px rgba(30, 58, 95, 0.15);
+        }
+        .highlight-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: var(--white);
+            font-size: 1.8rem;
+        }
+        .highlight-card h3 {
+            font-size: 1.3rem;
+            color: var(--dark-blue);
+            margin-bottom: 1rem;
+        }
+        .highlight-card p {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .certifications-strip {
+            background: var(--primary-blue);
+            padding: 2rem 0;
+            overflow: hidden;
+            position: relative;
+        }
+        .certifications-strip::before,
+        .certifications-strip::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 100px;
+            height: 100%;
+            z-index: 2;
+        }
+        .certifications-strip::before {
+            left: 0;
+            background: linear-gradient(90deg, var(--primary-blue), transparent);
+        }
+        .certifications-strip::after {
+            right: 0;
+            background: linear-gradient(-90deg, var(--primary-blue), transparent);
+        }
+        .cert-track {
+            display: flex;
+            gap: 3rem;
+            animation: scroll 30s linear infinite;
+            white-space: nowrap;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .cert-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        .cert-item i { color: var(--gold); }
+
+        .experience { background: var(--light-gray); }
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--primary-blue), var(--accent-blue));
+            border-radius: 3px;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            width: 50%;
+            padding: 0 3rem;
+        }
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+        }
+        .timeline-dot {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--white);
+            border: 4px solid var(--primary-blue);
+            border-radius: 50%;
+            top: 0;
+        }
+        .timeline-item:nth-child(odd) .timeline-dot { right: -10px; }
+        .timeline-item:nth-child(even) .timeline-dot { left: -10px; }
+        .timeline-content {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .timeline-content:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+        }
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            width: 0;
+            height: 0;
+            border: 10px solid transparent;
+        }
+        .timeline-item:nth-child(odd) .timeline-content::before {
+            right: -20px;
+            border-left-color: var(--white);
+        }
+        .timeline-item:nth-child(even) .timeline-content::before {
+            left: -20px;
+            border-right-color: var(--white);
+        }
+        .timeline-date {
+            display: inline-block;
+            background: var(--light-blue);
+            color: var(--primary-blue);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+        }
+        .timeline-title {
+            font-size: 1.3rem;
+            color: var(--dark-blue);
+            margin-bottom: 0.5rem;
+        }
+        .timeline-company {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .timeline-item:nth-child(odd) .timeline-company { justify-content: flex-end; }
+        .timeline-desc {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .timeline-scale {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--dark-blue);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 0.8rem;
+        }
+
+        .skills { background: var(--white); }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+        }
+        .skill-category {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        .skill-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-blue);
+        }
+        .skill-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-blue);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.3rem;
+        }
+        .skill-category h3 {
+            font-size: 1.2rem;
+            color: var(--dark-blue);
+        }
+        .skill-list { list-style: none; }
+        .skill-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: var(--dark-gray);
+            font-size: 0.95rem;
+        }
+        .skill-list li:last-child { border-bottom: none; }
+        .skill-list li i {
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        .projects { background: var(--light-gray); }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+        .project-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+        .project-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+            color: var(--white);
+            padding: 1.5rem 2rem;
+            position: relative;
+        }
+        .project-header::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            width: 100%;
+            height: 40px;
+            background: var(--white);
+            border-radius: 50% 50% 0 0;
+        }
+        .project-header h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+        .project-tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+        }
+        .project-body {
+            padding: 2rem;
+            padding-top: 1rem;
+        }
+        .project-flow {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .flow-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+        .flow-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        .flow-content h4 {
+            font-size: 0.95rem;
+            color: var(--dark-blue);
+            margin-bottom: 0.3rem;
+        }
+        .flow-content p {
+            font-size: 0.9rem;
+            color: var(--medium-gray);
+            line-height: 1.5;
+        }
+
+        .impact {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            color: var(--white);
+            padding: 4rem 0;
+        }
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+        .impact-item { padding: 1.5rem; }
+        .impact-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--gold);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .impact-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .tools { background: var(--white); }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .tool-card {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .tool-card:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-5px);
+        }
+        .tool-icon {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+        .tool-card h3 {
+            font-size: 1.1rem;
+            color: var(--dark-blue);
+            margin-bottom: 0.5rem;
+        }
+        .tool-card p {
+            font-size: 0.9rem;
+            color: var(--medium-gray);
+        }
+
+        .education { background: var(--light-gray); }
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+        .edu-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            transition: all 0.3s ease;
+        }
+        .edu-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+        }
+        .edu-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .edu-content h3 {
+            font-size: 1.2rem;
+            color: var(--dark-blue);
+            margin-bottom: 0.5rem;
+        }
+        .edu-school {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .edu-detail {
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+
+        .contact { background: var(--white); }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .contact-info h3 {
+            font-size: 2rem;
+            color: var(--dark-blue);
+            margin-bottom: 1.5rem;
+        }
+        .contact-info p {
+            color: var(--medium-gray);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            padding: 1.2rem;
+            background: var(--light-gray);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        .contact-item:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+            transform: translateX(10px);
+        }
+        .contact-item:hover .contact-icon {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+        .contact-item:hover .contact-text label,
+        .contact-item:hover .contact-text span {
+            color: var(--white);
+        }
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        .contact-text {
+            display: flex;
+            flex-direction: column;
+        }
+        .contact-text label {
+            font-size: 0.85rem;
+            color: var(--medium-gray);
+            margin-bottom: 0.2rem;
+            transition: color 0.3s ease;
+        }
+        .contact-text span {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--dark-blue);
+            transition: color 0.3s ease;
+        }
+        .contact-cta {
+            background: linear-gradient(135deg, var(--light-gray), var(--white));
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid var(--primary-blue);
+        }
+        .contact-cta h4 {
+            font-size: 1.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 1rem;
+        }
+        .contact-cta p {
+            color: var(--medium-gray);
+            margin-bottom: 2rem;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 2.5rem;
+            background: var(--primary-blue);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-blue);
+        }
+        .btn:hover {
+            background: transparent;
+            color: var(--primary-blue);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(30, 58, 95, 0.2);
+        }
+
+        footer {
+            background: var(--dark-blue);
+            color: var(--white);
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .footer-tagline {
+            opacity: 0.8;
+            margin-bottom: 2rem;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-links a {
+            color: var(--white);
+            opacity: 0.7;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+        .footer-links a:hover { opacity: 1; }
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-content { order: 2; }
+            .hero-image { order: 1; }
+            .profile-container {
+                width: 300px;
+                height: 300px;
+            }
+            .profile-img {
+                width: 250px;
+                height: 250px;
+            }
+            .hero-stats { justify-content: center; }
+            .about-grid,
+            .contact-grid { grid-template-columns: 1fr; }
+            .about-image { order: 2; }
+            .highlights-grid,
+            .skills-grid,
+            .tools-grid { grid-template-columns: repeat(2, 1fr); }
+            .projects-grid,
+            .education-grid { grid-template-columns: 1fr; }
+            .impact-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .section-title { font-size: 2rem; }
+            .highlights-grid,
+            .skills-grid,
+            .tools-grid,
+            .impact-grid { grid-template-columns: 1fr; }
+            .timeline::before { left: 30px; }
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 80px;
+                padding-right: 0;
+                text-align: left !important;
+            }
+            .timeline-dot {
+                left: 20px !important;
+                right: auto !important;
+            }
+            .timeline-content::before {
+                left: -20px !important;
+                right: auto !important;
+                border-right-color: var(--white) !important;
+                border-left-color: transparent !important;
+            }
+            .timeline-item:nth-child(odd) .timeline-company { justify-content: flex-start; }
+            .expertise-list { grid-template-columns: 1fr; }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">GS.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-award"></i> Textile Industry Leader
+                </div>
+                <h1>Gaurab Sarkar</h1>
+                <div class="hero-title">Vice President (R&D) | Textile Technologist</div>
+                <p class="hero-tagline">
+                    Driving innovation and excellence in textile technology with over 27 years of experience in quality assurance, product development, and sustainable manufacturing practices for global brands.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">27+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1L+</span>
+                        <span class="stat-label">Spindles Managed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Global Certifications</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <div class="profile-bg"></div>
+                    <img src="profile.jpg" alt="Gaurab Sarkar" class="profile-img">
+                    <div class="floating-icons">
+                        <div class="float-icon"><i class="fas fa-industry"></i></div>
+                        <div class="float-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="float-icon"><i class="fas fa-globe"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Leading Textile Innovation</h2>
+                <p class="section-subtitle">A seasoned professional driving quality and innovation in the textile industry</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image fade-in">
+                    <div class="about-img-wrapper">
+                        <img src="profile.jpg" alt="Gaurab Sarkar - Professional">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="years">27+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content fade-in">
+                    <h3>Pioneering Textile Technology & Quality Leadership</h3>
+                    <p>
+                        Dynamic and results-driven Textile Technologist with over 27 years of comprehensive experience in Quality Assurance, New Product Development, Raw Material Planning, and Management System Certification. Currently serving as Vice President – R&D at Arihant Spinning Mills (Vardhman Textiles Limited), overseeing 1,04,000 spindles across diverse yarn technologies.
+                    </p>
+                    <p>
+                        Proven expertise in melange yarn development, multi-technology spinning, global brand compliance, and cross-functional team leadership. Successfully collaborated with world-renowned brands including Victoria's Secret, Decathlon, Amazon, Primark, and Uniqlo, delivering innovative textile solutions that meet the highest international standards.
+                    </p>
+                    <div class="expertise-list">
+                        <div class="expertise-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Quality Assurance</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>New Product Development</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Raw Material Planning</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Textile Certifications</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Large Scale Operations</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Global Brand Compliance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="highlights" id="highlights">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Key Achievements</span>
+                <h2 class="section-title">Impact & Innovations</h2>
+                <p class="section-subtitle">Transforming textile manufacturing through innovation and excellence</p>
+            </div>
+            <div class="highlights-grid">
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Quality Assurance Leadership</h3>
+                    <p>Managing quality assurance for 1,04,000 spindles producing grey cotton, cotton blended melange, synthetic melange, and micro-fibre blended melange yarns.</p>
+                </div>
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Micro Modal Melange Yarn</h3>
+                    <p>Successfully established micro-modal based melange yarn production, creating premium textile products with enhanced aesthetic appeal and superior performance characteristics.</p>
+                </div>
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Vortex Yarn Innovation</h3>
+                    <p>Developed Vortex yarn with ring-yarn-equivalent drape and feel, combining the efficiency of vortex spinning with the premium quality of traditional ring yarn.</p>
+                </div>
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Open-End Market Expansion</h3>
+                    <p>Opened new market avenues for open-end melange yarn, developing cost-effective solutions while maintaining quality standards for diverse textile applications.</p>
+                </div>
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainable Textile Solutions</h3>
+                    <p>Pioneered expertise in sustainable and recycled cotton blends, driving environmental responsibility while meeting growing market demand for eco-friendly textiles.</p>
+                </div>
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Global Certifications</h3>
+                    <p>Achieved and maintained prestigious international certifications including GOTS, OCS, GRS, OEKO-TEX, Fair Trade, SA-8000, BSCI, SUPIMA, and FSC.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="certifications-strip">
+        <div class="cert-track">
+            <div class="cert-item"><i class="fas fa-award"></i> ISO 9001 (QMS)</div>
+            <div class="cert-item"><i class="fas fa-award"></i> ISO 14001 (EMS)</div>
+            <div class="cert-item"><i class="fas fa-award"></i> OHSAS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> GOTS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> OCS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> GRS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> OEKO-TEX Standard</div>
+            <div class="cert-item"><i class="fas fa-award"></i> Fair Trade Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> SA-8000 Compliant</div>
+            <div class="cert-item"><i class="fas fa-award"></i> BSCI Audited</div>
+            <div class="cert-item"><i class="fas fa-award"></i> SUPIMA Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> FSC Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> ISO 9001 (QMS)</div>
+            <div class="cert-item"><i class="fas fa-award"></i> ISO 14001 (EMS)</div>
+            <div class="cert-item"><i class="fas fa-award"></i> OHSAS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> GOTS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> OCS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> GRS Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> OEKO-TEX Standard</div>
+            <div class="cert-item"><i class="fas fa-award"></i> Fair Trade Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> SA-8000 Compliant</div>
+            <div class="cert-item"><i class="fas fa-award"></i> BSCI Audited</div>
+            <div class="cert-item"><i class="fas fa-award"></i> SUPIMA Certified</div>
+            <div class="cert-item"><i class="fas fa-award"></i> FSC Certified</div>
+        </div>
+    </div>
+
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Career Journey</span>
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-subtitle">A progressive career marked by leadership and innovation in textile technology</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">June 2023 – Present</span>
+                        <h3 class="timeline-title">Vice President – R&D</h3>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Arihant Spinning Mills (Vardhman Textiles Ltd.), Malerkotla
+                        </div>
+                        <p class="timeline-desc">
+                            Quality assurance of 1,04,000 spindles producing grey cotton, cotton blended melange, synthetic melange, and micro-fibre blended melange yarns. Technologies include Normal Ring, Siro, Siro Compact, Vortex, and Open-End spinning. Implemented Kaizen project on NOB material to improve performance outcomes.
+                        </p>
+                        <span class="timeline-scale">1,04,000 Spindles</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2016 – June 2023</span>
+                        <h3 class="timeline-title">Assistant Vice President – R&D</h3>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Chenab Textile Mills, Kathua
+                        </div>
+                        <p class="timeline-desc">
+                            Managed 1,10,000-spindle melange unit with complete oversight of New Product Development, sampling, and packing operations. Led end-to-end quality oversight and process optimization initiatives.
+                        </p>
+                        <span class="timeline-scale">1,10,000 Spindles</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Sep 2012 – 2016</span>
+                        <h3 class="timeline-title">DGM – Quality Assurance</h3>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Winsome Textile Industries
+                        </div>
+                        <p class="timeline-desc">
+                            Directed quality assurance for Unit 1 (65,000 spindles – grey, cotton & blended melange) and Unit 2 (42,000 spindles – grey cotton). Managed NPD and sampling operations across both units.
+                        </p>
+                        <span class="timeline-scale">1,07,000 Spindles</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Mar 2008 – Aug 2012</span>
+                        <h3 class="timeline-title">Sr. Manager – QA</h3>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Chenab Textile Mills
+                        </div>
+                        <p class="timeline-desc">
+                            Managed quality assurance for cotton & blended melange yarn, including fibre-dyed and yarn-dyed varieties. Specialized in fancy melange development and quality standardization.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jun 2007 – Feb 2008</span>
+                        <h3 class="timeline-title">Manager – QA</h3>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Pratibha Syntex
+                        </div>
+                        <p class="timeline-desc">
+                            Oversaw quality assurance for 50,000 spindles producing grey cotton & Vortex spinning, plus 12,000-spindle melange unit. Implemented quality control protocols and testing standards.
+                        </p>
+                        <span class="timeline-scale">62,000 Spindles</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Apr 1998 – Jun 2007</span>
+                        <h3 class="timeline-title">Dy. Manager – QA</h3>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> RSWM Ltd., Mandapam
+                        </div>
+                        <p class="timeline-desc">
+                            Established foundation in textile quality assurance with focus on melange yarn quality, mixing determination, and packing & production oversight. Built expertise in textile testing and quality systems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Skills & Competencies</h2>
+                <p class="section-subtitle">Comprehensive technical and operational capabilities in textile technology</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-microscope"></i></div>
+                        <h3>Technical Expertise</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-star"></i> Melange Yarn Development</li>
+                        <li><i class="fas fa-star"></i> Vortex & Open-End Spinning</li>
+                        <li><i class="fas fa-star"></i> Fibre Blending & Mixing</li>
+                        <li><i class="fas fa-star"></i> Siro & Compact Spinning</li>
+                        <li><i class="fas fa-star"></i> Raw Material Optimization</li>
+                        <li><i class="fas fa-star"></i> Product Innovation</li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-tasks"></i></div>
+                        <h3>Operational Excellence</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-star"></i> Quality Management Systems</li>
+                        <li><i class="fas fa-star"></i> Vendor Development</li>
+                        <li><i class="fas fa-star"></i> Cost Optimization</li>
+                        <li><i class="fas fa-star"></i> Mixing Matrix Planning</li>
+                        <li><i class="fas fa-star"></i> Customer Liaison</li>
+                        <li><i class="fas fa-star"></i> Team Leadership</li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>Certifications</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-star"></i> QMS Lead Auditor (ISO 9001)</li>
+                        <li><i class="fas fa-star"></i> EMS Lead Auditor (ISO 14001)</li>
+                        <li><i class="fas fa-star"></i> GOTS, GRS, OCS</li>
+                        <li><i class="fas fa-star"></i> OEKO-TEX Standard</li>
+                        <li><i class="fas fa-star"></i> Global Textile Compliance</li>
+                        <li><i class="fas fa-star"></i> Brand Assessment Expert</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="impact">
+        <div class="container">
+            <div class="impact-grid">
+                <div class="impact-item">
+                    <span class="impact-number">27+</span>
+                    <span class="impact-label">Years Experience</span>
+                </div>
+                <div class="impact-item">
+                    <span class="impact-number">1L+</span>
+                    <span class="impact-label">Spindles Managed</span>
+                </div>
+                <div class="impact-item">
+                    <span class="impact-number">5+</span>
+                    <span class="impact-label">Global Brands</span>
+                </div>
+                <div class="impact-item">
+                    <span class="impact-number">12+</span>
+                    <span class="impact-label">Certifications</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Innovations</span>
+                <h2 class="section-title">Key Projects</h2>
+                <p class="section-subtitle">Problem-solving through innovation and technical excellence</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Micro Modal Melange Yarn</h3>
+                        <span class="project-tag">Product Development</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-flow">
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                                <div class="flow-content">
+                                    <h4>Problem</h4>
+                                    <p>Market demand for premium melange yarns with enhanced softness and aesthetic appeal in the modal segment.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-lightbulb"></i></div>
+                                <div class="flow-content">
+                                    <h4>Solution</h4>
+                                    <p>Established specialized micro-modal based melange yarn production through innovative fiber blending and spinning techniques.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-chart-line"></i></div>
+                                <div class="flow-content">
+                                    <h4>Impact</h4>
+                                    <p>Created premium product line for high-end fashion brands, opening new market segments and revenue streams.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Vortex Yarn Enhancement</h3>
+                        <span class="project-tag">Technology Innovation</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-flow">
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                                <div class="flow-content">
+                                    <h4>Problem</h4>
+                                    <p>Vortex yarn lacked the premium drape and feel of ring-spun yarn, limiting its application in high-quality fabrics.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-lightbulb"></i></div>
+                                <div class="flow-content">
+                                    <h4>Solution</h4>
+                                    <p>Engineered process modifications and fiber preparation techniques to achieve ring-yarn-equivalent characteristics.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-chart-line"></i></div>
+                                <div class="flow-content">
+                                    <h4>Impact</h4>
+                                    <p>Successfully bridged quality gap while maintaining production efficiency, expanding vortex yarn applications.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Open-End Market Development</h3>
+                        <span class="project-tag">Market Expansion</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-flow">
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                                <div class="flow-content">
+                                    <h4>Problem</h4>
+                                    <p>Limited market penetration for open-end melange yarn due to quality perceptions and application constraints.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-lightbulb"></i></div>
+                                <div class="flow-content">
+                                    <h4>Solution</h4>
+                                    <p>Developed quality improvement protocols and identified new application areas for open-end melange yarn products.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-chart-line"></i></div>
+                                <div class="flow-content">
+                                    <h4>Impact</h4>
+                                    <p>Opened new market avenues for open-end melange yarn, significantly expanding customer base and applications.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Kaizen NOB Material Project</h3>
+                        <span class="project-tag">Process Improvement</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-flow">
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                                <div class="flow-content">
+                                    <h4>Problem</h4>
+                                    <p>Suboptimal performance outcomes in NOB (Non-Operable Breaks) material handling affecting production efficiency.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-lightbulb"></i></div>
+                                <div class="flow-content">
+                                    <h4>Solution</h4>
+                                    <p>Implemented comprehensive Kaizen project focusing on NOB material optimization and process standardization.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <div class="flow-icon"><i class="fas fa-chart-line"></i></div>
+                                <div class="flow-content">
+                                    <h4>Impact</h4>
+                                    <p>Significantly improved performance outcomes and operational efficiency across spinning operations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tools" id="tools">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Technology</span>
+                <h2 class="section-title">Tools & Equipment</h2>
+                <p class="section-subtitle">Advanced testing and production technologies</p>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card fade-in">
+                    <div class="tool-icon"><i class="fas fa-microscope"></i></div>
+                    <h3>HVI 1000</h3>
+                    <p>High Volume Instrument for comprehensive fiber testing and quality analysis</p>
+                </div>
+                <div class="tool-card fade-in">
+                    <div class="tool-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>AFIS PRO 2</h3>
+                    <p>Advanced Fiber Information System for detailed fiber characterization</p>
+                </div>
+                <div class="tool-card fade-in">
+                    <div class="tool-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Uster Systems</h3>
+                    <p>UT6, UT5, UTR4, UTJ4, Uster Classimat for yarn quality testing</p>
+                </div>
+                <div class="tool-card fade-in">
+                    <div class="tool-icon"><i class="fas fa-vial"></i></div>
+                    <h3>Fibre Testing Instruments</h3>
+                    <p>Fibre Q 360, Fibre Expert, Lab On-Line, Quantum 4, Zweigle Friction Tester</p>
+                </div>
+                <div class="tool-card fade-in">
+                    <div class="tool-icon"><i class="fas fa-industry"></i></div>
+                    <h3>Advanced Spinning</h3>
+                    <p>LMW, KTTM, Rieter, Trutzschler with Slub, Injection Slub, Vario-Siro</p>
+                </div>
+                <div class="tool-card fade-in">
+                    <div class="tool-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Testing Equipment</h3>
+                    <p>CASCADE Lea Strength Tester, Lab Expert, Roving Stop Motion, Pilling Tester</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Academic Background</span>
+                <h2 class="section-title">Education & Credentials</h2>
+                <p class="section-subtitle">Strong academic foundation in textile technology and sciences</p>
+            </div>
+            <div class="education-grid">
+                <div class="edu-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="edu-content">
+                        <h3>Master of Technology (M.Tech)</h3>
+                        <div class="edu-school">NIT Jalandhar</div>
+                        <div class="edu-detail">Textile Technology</div>
+                    </div>
+                </div>
+                <div class="edu-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-university"></i></div>
+                    <div class="edu-content">
+                        <h3>Bachelor of Technology (B.Tech)</h3>
+                        <div class="edu-school">University of Calcutta</div>
+                        <div class="edu-detail">Institute of Jute Technology - Textile Technology</div>
+                    </div>
+                </div>
+                <div class="edu-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-atom"></i></div>
+                    <div class="edu-content">
+                        <h3>Bachelor of Science (B.Sc Hons.)</h3>
+                        <div class="edu-school">University of Calcutta</div>
+                        <div class="edu-detail">Physics (Honours)</div>
+                    </div>
+                </div>
+                <div class="edu-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="edu-content">
+                        <h3>Lead Auditor Certification</h3>
+                        <div class="edu-school">Bureau of Indian Standards (BIS)</div>
+                        <div class="edu-detail">QMS (ISO 9001) & EMS (ISO 14001)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact</h2>
+                <p class="section-subtitle">Let's discuss how we can collaborate on textile innovation</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always interested in discussing new opportunities, textile innovations, and industry collaborations. Whether you're looking for expertise in quality assurance, new product development, or sustainable textile solutions, feel free to reach out.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <label>Email</label>
+                                <span>gaurabsarkar@yahoo.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <label>Alternative Email</label>
+                                <span>gaurabsarkar.utln@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-text">
+                                <label>Phone</label>
+                                <span>+91 9906046108 / 7889421802</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-text">
+                                <label>Location</label>
+                                <span>Malerkotla, Punjab, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta fade-in">
+                    <h4>Download My CV</h4>
+                    <p>Get a comprehensive overview of my experience, skills, and achievements in the textile industry.</p>
+                    <a href="https://drive.google.com/file/d/1_Hp4sDec-mYGUfXOin1Urw3wBpPso50l/view?usp=sharing" target="_blank" class="btn">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(30, 58, 95, 0.1);">
+                        <p style="font-size: 0.9rem; color: var(--medium-gray); margin-bottom: 1rem;">Languages</p>
+                        <div style="display: flex; gap: 1rem; justify-content: center;">
+                            <span style="background: var(--light-gray); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;">English</span>
+                            <span style="background: var(--light-gray); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;">Hindi</span>
+                            <span style="background: var(--light-gray); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;">Bengali</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Gaurab Sarkar</div>
+            <p class="footer-tagline">Vice President (R&D) | Textile Technologist | Quality Leader</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gaurab Sarkar. All rights reserved. | Designed for Professional Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
